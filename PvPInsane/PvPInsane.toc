@@ -1,0 +1,16 @@
+## Interface: 120001
+## Title: |cff63d8ffPvP|r |cff9b7cffInsane|r
+## Notes: Icy PvP kill announcer with stylish options panel and minimap button
+## Author: ChatGPT + user assets
+## Version: 1.1.3
+## Category: PvP
+## IconTexture: Interface\AddOns\PvPInsane\media\PvPInsaneSkull.tga
+## SavedVariables: PvPInsaneDB
+## LoadSavedVariablesFirst: true
+## AddonCompartmentFunc:PvPInsane_OpenOptions
+
+PvPInsaneDB.lua
+PvPInsaneSoundSystem.lua
+PvPInsane.lua
+PvPInsaneMinimap.lua
+PvPInsaneOptions.lua
